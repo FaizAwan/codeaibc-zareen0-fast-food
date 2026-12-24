@@ -1,2 +1,5 @@
-# codeaibc-zareen0-fast-food
-fast food by Zareen
+# fast food
+
+Built by **Zareen** with CodeAIBC Studio.
+
+Live website: https://codeaibc.commandercity.org/zareen0/fast-food/
